@@ -1,0 +1,13 @@
+labor_id,lote_id,labor,tipo,fecha_programada,prioridad,estado,nota,temp_min_c,temp_max_c,humedad_max_pct,viento_max_kmh,rafaga_max_kmh,lluvia_max_pct
+L01,MEZ,Aplicación foliar de micronutrientes (Zn y B),Aplicación foliar,2026-12-07,Alta,Pendiente,Aplicar temprano por la mañana; evitar deriva hacia lotes vecinos.,10,28,85,15,25,30
+L02,MEZ,Monitoreo de trips y mosquita blanca,Monitoreo,2026-12-04,Media,Completada,Revisar envés de hojas en 20 plantas por surco.,5,35,100,40,60,100
+L03,MEZ,Fertirriego por goteo (N-K),Riego,2026-12-08,Alta,Pendiente,Verificar presión de cintilla antes de inyectar.,5,35,100,40,60,60
+L04,MEZ,Deshierbe manual entre surcos,Cultural,2026-12-03,Media,Completada,Cuadrilla de 6 personas.,5,32,100,35,50,40
+L05,NOR,Aplicación de herbicida postemergente,Aplicación programada,2026-12-09,Alta,Pendiente,Maleza de hoja ancha en 2 a 4 hojas; respetar etiqueta del producto.,12,30,80,12,20,20
+L06,NOR,Segunda fertilización nitrogenada y aporque,Fertilización,2026-12-10,Alta,Pendiente,Incorporar el fertilizante con el aporque.,5,35,100,25,40,40
+L07,NOR,Monitoreo de gusano cogollero,Monitoreo,2026-12-04,Media,Completada,Daño bajo el umbral; repetir en 7 días.,5,35,100,40,60,100
+L08,NOR,Riego de auxilio por gravedad,Riego,2026-12-06,Media,En proceso,Turno de agua asignado por la asociación de usuarios.,3,35,100,40,60,70
+L09,SIS,Aplicación foliar de boro y calcio para amarre de flor,Aplicación foliar,2026-12-07,Alta,Pendiente,No aplicar en horas de máxima actividad de polinizadores.,12,27,85,12,20,30
+L10,SIS,Aplicación preventiva de fungicida (antracnosis y roya),Aplicación programada,2026-12-11,Media,Pendiente,Rotar modo de acción respecto a la aplicación anterior.,10,28,90,15,25,20
+L11,SIS,Monitoreo de floración y conteo de vainas,Monitoreo,2026-12-05,Media,Completada,Floración cercana al 50 %.,5,35,100,40,60,100
+L12,SIS,Riego ligero para evitar estrés en floración,Riego,2026-12-08,Alta,Pendiente,Lámina ligera; evitar encharcamiento.,3,35,100,40,60,60
